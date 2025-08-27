@@ -1,0 +1,29 @@
+.footer {
+  background: #181818;
+  color: #fff;
+  padding: 2rem 0 1rem 0;
+  text-align: center;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+.footer-socials a {
+  color: #fff;
+  font-size: 2rem;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.footer-socials a:hover {
+  color: #0088ff;
+  transform: scale(1.15);
+}
+
+.footer-copy {
+  font-size: 1rem;
+  opacity: 0.7;
+}

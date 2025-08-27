@@ -1,0 +1,112 @@
+.hero {
+  padding: 7rem 0 6rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 75vh;
+  background: linear-gradient(90deg, #eaf6ff 0%, #f6f8fa 100%);
+}
+
+.hero-content {
+  max-width: 600px;
+  margin-right: 3rem;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  margin-bottom: 1.2rem;
+  font-weight: 700;
+  color: #161e2e;
+}
+
+.hero h2 {
+  font-size: 1.8rem;
+  color: #0088ff;
+  font-weight: 600;
+  margin-bottom: 0.7rem;
+}
+
+.hero p {
+  color: #4b5c6b;
+  font-size: 1.17rem;
+  margin-bottom: 2rem;
+}
+
+.hero .highlight {
+  color: #0088ff;
+  background: linear-gradient(90deg, #0088ff 30%, #61dafb 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1.1rem;
+}
+
+.btn {
+  padding: 0.85rem 1.7rem;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s, box-shadow 0.2s, color 0.2s;
+  outline: none;
+  text-decoration: none;
+  margin-bottom: 0.5rem;
+}
+
+.primary-btn {
+  background: linear-gradient(90deg, #0088ff 60%, #61dafb 100%);
+  color: #fff;
+  box-shadow: 0 3px 12px #0088ff33;
+}
+
+.secondary-btn {
+  background: #fff;
+  color: #0088ff;
+  border: 2px solid #0088ff;
+  box-shadow: 0 3px 12px #eaf6ff;
+}
+
+.hero-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-img-placeholder {
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #eaf6ff 70%, #f5f0ff 100%);
+  box-shadow: 0 4px 32px #0088ff22;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-img {
+  width: 100%; 
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    padding: 5rem 0 2.5rem 0;
+  }
+  .hero-content {
+    margin-right: 0;
+    margin-bottom: 2.7rem;
+    text-align: center;
+  }
+  .hero-image {
+    justify-content: center;
+  }
+}
